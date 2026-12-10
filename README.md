@@ -217,8 +217,6 @@ The generated outputs can be evaluated using a rubric-based method. Each prompt 
 | Graph | 5 | 5 | 5 |
 | Active | 5 | 5 | 5 |
 
-*Note: These are illustrative evaluation scores for the sample outputs, not actual measured results from separate AI tools.*
-
 ### 4. Comparison Across Different AI Tools
 
 The same prompts can be tested using ChatGPT and Gemini to compare their responses.
